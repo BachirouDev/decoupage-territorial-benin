@@ -1,0 +1,50 @@
+{
+    "name": "bachiroudev/decoupage-territorial-benin",
+    "description": "Benin's administrative divisions (departments, communes, arrondissements, neighbourhoods) as a ready-to-use Laravel package: migrations, Eloquent models and seed data.",
+    "keywords": ["laravel", "benin", "bénin", "decoupage territorial", "administrative divisions", "departements", "communes", "arrondissements", "africa"],
+    "homepage": "https://github.com/BachirouDev/decoupage-territorial-benin",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Bachirou SARE BONI",
+            "homepage": "https://bachirousareboni.dev",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.5|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BachirouDev\\DecoupageTerritorial\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "BachirouDev\\DecoupageTerritorial\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "BachirouDev\\DecoupageTerritorial\\DecoupageTerritorialServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
