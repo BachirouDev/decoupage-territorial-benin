@@ -13,7 +13,7 @@ Stop copying the same lists into every project. Install the package, run one com
 
 | Package | PHP | Laravel |
 |---------|-----|---------|
-| 1.x     | 8.2+ | 11, 12, 13 |
+| 1.x     | 8.2+ (8.3+ for Laravel 13) | 12, 13 |
 
 ## Installation
 

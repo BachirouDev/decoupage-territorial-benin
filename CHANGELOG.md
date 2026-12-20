@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Migrations for departements, communes, arrondissements and quartiers, with foreign keys and configurable table names.
 - Eloquent models with relations in both directions (`hasMany`, `belongsTo`, `hasManyThrough`).
 - Seed data for the 12 departments and 77 communes of Benin, and the `php artisan decoupage:seed` command.
-- Test suite (Orchestra Testbench) and GitHub Actions CI for Laravel 11, 12 and 13.
+- Test suite (Orchestra Testbench) and GitHub Actions CI for Laravel 12 and 13.
 - MIT license, English README with a French section, contributing guide.
 
 ### Changed
